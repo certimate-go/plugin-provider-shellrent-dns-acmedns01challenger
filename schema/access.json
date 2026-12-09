@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "shellrent-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.shellrent-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.shellrent-dns.access.token",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

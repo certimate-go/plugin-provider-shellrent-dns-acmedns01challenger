@@ -1,0 +1,7 @@
+{
+  "plugin.shellrent-dns.name": "Shellrent (DEPRECATED)",
+  "plugin.shellrent-dns.description": "ACME DNS-01 via Shellrent (DEPRECATED).",
+  "plugin.shellrent-dns.access.username": "Username",
+  "plugin.shellrent-dns.access.token": "Token",
+  "plugin.shellrent-dns.config.httpTimeout": "API request timeout in seconds"
+}
